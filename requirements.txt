@@ -1,0 +1,5 @@
+No external libraries required.
+Uses Python standard libraries:
+- socket
+- datetime
+- random
